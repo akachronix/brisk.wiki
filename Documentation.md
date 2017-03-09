@@ -43,6 +43,7 @@ These are in both Math and the PtrMath namespaces, except for the Pi function.
 
 Method With Pointers:
 
+
 long double answer;
 
 PtrMath::Multiply(&answer, 3, 6);
@@ -50,5 +51,6 @@ PtrMath::Multiply(&answer, 3, 6);
 **OR**
 
 Method With Variables:
+
 
 long double answer = Math::Add(50, 50);
