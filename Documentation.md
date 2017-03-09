@@ -19,7 +19,7 @@ Everything.h has many functions for dealing with I/O. Maybe too many. Anyway, in
 
 *Sht - short,
 
-Example:
+**Example**
 
 long double example = IO::lDblInput(question);
 
