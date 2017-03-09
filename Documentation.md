@@ -1,5 +1,3 @@
-Welcome to the everything.h wiki!
-
 # IO Functions
 Everything.h has many functions for dealing with I/O. Maybe too many. Anyway, instead of listing each one I will give you the prefixes.
 
