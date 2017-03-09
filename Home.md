@@ -12,7 +12,8 @@ Str - string,
 Lng - long,
 Sht - short,
 
-**Example: **
+Example:
+
 long double example = IO::lDblInput(question);
 
 # Math and PtrMath Functions
@@ -32,6 +33,7 @@ This header file also has math functions. I will go ahead and list them.
 These are in both Math and the PtrMath namespaces, except for the Pi function.
 
 **Example**
+
 Method With Pointers:
 
 long double answer;
